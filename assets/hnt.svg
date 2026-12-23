@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="222" viewBox="0 0 1080 222">
+<title>Nguyen Hoang Tuan — Architect &amp; AEC Software Developer</title>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#273647"/></pattern>
+<g id="floor" stroke-linejoin="round"><path d="M735 91l168-72 128 55-168 72z" fill="#142133"/><path d="M735 91v7l128 55 168-72v-7l-168 72z" fill="#263344"/><path d="M863 146v7M781 71l128 55M850 42l128 55M799 118l168-72" fill="none" opacity=".5"/></g>
+</defs>
+<rect width="1080" height="222" rx="12" fill="#080f1f"/>
+<rect x="682" width="398" height="222" fill="url(#grid)"/>
+<g stroke="#f9ead1" stroke-width="1.7">
+<use href="#floor" y="56"/><use href="#floor" y="28"/>
+<path d="M735 91v56m128-1v56m168-128v56m-214 24v28m105-61v56m55-80v56" opacity=".8"/>
+<use href="#floor"/>
+<path d="M735 91l128 55 168-72" fill="none" stroke="#ff5917" stroke-width="6"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#f9ead1">
+<text x="46" y="61" fill="#ff672b" font-size="20" font-weight="bold" letter-spacing="4">HNT  /  HO CHI MINH CITY</text>
+<text x="43" y="124" font-size="55" font-weight="700" letter-spacing="-1.5">Nguyen Hoang Tuan</text>
+<text x="46" y="171" font-size="28">Architect &amp; AEC Software Developer</text>
+</g></svg>
